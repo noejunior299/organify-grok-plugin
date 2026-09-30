@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "organify": {
+      "type": "http",
+      "url": "https://mcp.organify.studio/mcp",
+      "note": "Organify's hosted MCP server for workspaces, projects, tasks, sprints, notifications and background jobs. Connects over Streamable HTTP and authorizes with OAuth 2.1 + PKCE in the browser (Google, GitHub, or 6-digit email code) — nothing to install, no API key to paste."
+    }
+  }
+}

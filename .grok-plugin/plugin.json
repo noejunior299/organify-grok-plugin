@@ -1,0 +1,20 @@
+{
+  "name": "organify",
+  "version": "1.0.0",
+  "description": "Manage Organify workspaces, projects, tasks and sprints from Grok Build via Organify's hosted MCP server.",
+  "author": {
+    "name": "Organify",
+    "url": "https://github.com/organifystudio"
+  },
+  "repository": "https://github.com/organifystudio/organify-grok-plugin",
+  "homepage": "https://organify.studio",
+  "license": "MIT",
+  "keywords": [
+    "organify",
+    "organify mcp",
+    "organify projects",
+    "organify tasks",
+    "organify workspaces",
+    "organify sprints"
+  ]
+}
