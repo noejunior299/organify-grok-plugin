@@ -1,6 +1,22 @@
-# Organify plugin for Grok Build
+# Organify plugin for Grok Build & Claude Code
 
-Official Organify plugin: manage workspaces, projects, tasks, sprints, notifications, and background jobs from Grok Build via Organify's hosted MCP server.
+Official Organify plugin: manage workspaces, projects, tasks, sprints, notifications, and background jobs from Grok Build or Claude Code via Organify's hosted MCP server.
+
+- **MCP server:** `https://mcp.organify.studio/mcp` (Streamable HTTP, declared in `.mcp.json`)
+- **Auth:** OAuth 2.1 + PKCE with dynamic client registration, completed in the browser on first connection — Google, GitHub, or a 6-digit email code. Nothing to install, no API key to paste.
+- **Skill:** `skills/organify/SKILL.md` (discovery, reporting, and write-op confirmation workflows)
+- **Slash commands (Claude Code):** `/organify:organify-status`, `/organify:organify-triage`, `/organify:organify-inbox`
+
+## Install
+
+**Claude Code** (via our marketplace):
+```
+/plugin marketplace add organifystudio/organify-grok-plugin
+/plugin install organify@organify
+```
+Or install directly: `/plugin install https://github.com/organifystudio/organify-grok-plugin`
+
+**Grok Build:** via the [xAI plugin marketplace](https://github.com/xai-org/plugin-marketplace) (submission pending) — `/marketplace`, then install `organify`.
 
 - **MCP server:** `https://mcp.organify.studio/mcp` (Streamable HTTP, declared in `.mcp.json`)
 - **Auth:** OAuth 2.1 + PKCE with dynamic client registration, completed in the browser on first connection — Google, GitHub, or a 6-digit email code. Nothing to install, no API key to paste.

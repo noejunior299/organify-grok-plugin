@@ -1,0 +1,21 @@
+{
+  "name": "organify",
+  "description": "Official Organify plugins for Claude Code.",
+  "owner": {
+    "name": "Organify",
+    "url": "https://github.com/organifystudio"
+  },
+  "plugins": [
+    {
+      "name": "organify",
+      "source": "./",
+      "description": "Manage Organify workspaces, projects, tasks and sprints via Organify's hosted MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Organify",
+        "url": "https://github.com/organifystudio"
+      },
+      "keywords": ["organify", "organify projects", "organify tasks"]
+    }
+  ]
+}
